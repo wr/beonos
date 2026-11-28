@@ -172,6 +172,10 @@ static/                     The installer site at wr.github.io/beonos
 bang-olufsen_beogram_rx2_sch.pdf   RX 2 service-manual schematic, for reference
 ```
 
+## Getting help
+
+Questions? Ask in [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k), where other builders can help too. Found a bug or want a feature? Open an [issue](https://github.com/wr/beonos/issues).
+
 ## Credits
 
 ESPHome, the Seeed Studio XIAO ESP32-C6, KiCad, and Bang & Olufsen's engineers, who documented the RX2 well enough to reverse a splice point out of it forty years later.
